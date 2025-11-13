@@ -1,0 +1,4 @@
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net10.0\labPrograms.GeneratedMSBuildEditorConfig.editorconfig
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net10.0\labPrograms.AssemblyInfoInputs.cache
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net10.0\labPrograms.AssemblyInfo.cs
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net10.0\labPrograms.csproj.CoreCompileInputs.cache

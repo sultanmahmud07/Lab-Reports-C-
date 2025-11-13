@@ -1,0 +1,14 @@
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\bin\Debug\net8.0\labPrograms.exe
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\bin\Debug\net8.0\labPrograms.deps.json
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\bin\Debug\net8.0\labPrograms.runtimeconfig.json
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\bin\Debug\net8.0\labPrograms.dll
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\bin\Debug\net8.0\labPrograms.pdb
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net8.0\labPrograms.GeneratedMSBuildEditorConfig.editorconfig
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net8.0\labPrograms.AssemblyInfoInputs.cache
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net8.0\labPrograms.AssemblyInfo.cs
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net8.0\labPrograms.csproj.CoreCompileInputs.cache
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net8.0\labPrograms.dll
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net8.0\refint\labPrograms.dll
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net8.0\labPrograms.pdb
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net8.0\labPrograms.genruntimeconfig.cache
+D:\NEXT-Lavel\C-Sharp-Lab\labPrograms\obj\Debug\net8.0\ref\labPrograms.dll

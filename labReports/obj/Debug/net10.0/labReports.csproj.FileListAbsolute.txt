@@ -1,0 +1,14 @@
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\bin\Debug\net10.0\labReports.exe
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\bin\Debug\net10.0\labReports.deps.json
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\bin\Debug\net10.0\labReports.runtimeconfig.json
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\bin\Debug\net10.0\labReports.dll
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\bin\Debug\net10.0\labReports.pdb
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\obj\Debug\net10.0\labReports.GeneratedMSBuildEditorConfig.editorconfig
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\obj\Debug\net10.0\labReports.AssemblyInfoInputs.cache
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\obj\Debug\net10.0\labReports.AssemblyInfo.cs
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\obj\Debug\net10.0\labReports.csproj.CoreCompileInputs.cache
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\obj\Debug\net10.0\labReports.dll
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\obj\Debug\net10.0\refint\labReports.dll
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\obj\Debug\net10.0\labReports.pdb
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\obj\Debug\net10.0\labReports.genruntimeconfig.cache
+D:\NEXT-Lavel\C-Sharp-Lab\labReports\obj\Debug\net10.0\ref\labReports.dll
